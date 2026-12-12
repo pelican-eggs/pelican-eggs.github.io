@@ -193,6 +193,17 @@
 				},
 				{
 					"egg": {
+						"name": "Mendil",
+						"meta": {
+							"version": "PLCN_v3"
+						},
+						"description": "Mendil: a music bot for TeamSpeak 3 and 6 servers. People type !play with a song, a YouTube link or a Spotify link in the channel chat, and Mendil plays it in the voice channel. Queue, internet radio, admin and listener roles, and a web panel on this server's port. Docs: https://ulaski.github.io/mendil/guides/pterodactyl/"
+					},
+					"download_url": "https://raw.githubusercontent.com/pelican-eggs/chatbots/refs/heads/main/teamspeak3/mendil/egg-mendil.yaml",
+					"readme": ""
+				},
+				{
+					"egg": {
 						"name": "PhantomBot",
 						"meta": {
 							"version": "PLCN_v3"
