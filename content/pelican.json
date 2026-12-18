@@ -1211,11 +1211,11 @@
 					"egg": {
 						"name": "Arma Reforger",
 						"meta": {
-							"version": "PLCN_v2"
+							"version": "PLCN_v3"
 						},
 						"description": "Experience authentic Cold War combat and join friends in the struggle for a sprawling, 51 km² mid-Atlantic island — or take on the role of Game Master and create your very own scenarios for others to enjoy."
 					},
-					"download_url": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/refs/heads/main/arma/arma_reforger/egg-arma-reforger.json",
+					"download_url": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/refs/heads/main/arma/arma_reforger/egg-arma-reforger.yaml",
 					"readme": ""
 				},
 				{
